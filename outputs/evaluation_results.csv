@@ -1,0 +1,6 @@
+model,model_type,auprc,precision_fraud,recall_fraud,f1_fraud,true_positives,false_positives,false_negatives,true_negatives
+Majority class baseline,supervised baseline,0.0017,0.0000,0.0000,0.0000,0,0,95,56651
+Logistic regression,supervised,0.7298,0.0541,0.8947,0.1020,85,1486,10,55165
+Hist gradient boosting,supervised,0.8607,0.9176,0.8211,0.8667,78,7,17,56644
+Isolation Forest,unsupervised,0.1191,0.1939,0.2000,0.1969,19,79,76,56572
+One-Class SVM,unsupervised,0.2277,0.0452,0.8737,0.0860,83,1753,12,54898

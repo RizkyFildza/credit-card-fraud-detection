@@ -1,0 +1,10 @@
+# The dataset is about 144 MB, which is over the GitHub file size limit.
+# Download it from Kaggle as described in the README.
+data/creditcard.csv
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

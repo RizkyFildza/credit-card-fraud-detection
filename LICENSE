@@ -1,0 +1,14 @@
+Copyright (c) 2026 Rizky Fildza
+
+Permission is granted to use, copy, modify, and share the code in this
+project for any purpose, free of charge. Attribution is appreciated but not
+required. The code is provided as is, without warranty of any kind, and the
+author accepts no liability for any damage arising from its use.
+
+The Credit Card Fraud Detection dataset is not covered by this license. The
+dataset file (creditcard.csv) belongs to its original authors and is
+distributed through Kaggle at
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud under its own terms:
+the database is released under the Open Database License (ODbL) and its
+contents under the Database Contents License (DbCL) v1.0. Follow those terms
+when you download, use, or redistribute the data.
